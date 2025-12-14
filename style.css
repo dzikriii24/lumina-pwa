@@ -1,0 +1,44 @@
+:root {
+    --bg: #ffffff;
+    --text: #1a1a1a;
+    --accent: #000000;
+    --gray: #f4f4f4;
+}
+
+body { margin: 0; font-family: 'Helvetica Neue', sans-serif; color: var(--text); line-height: 1.6; }
+a { text-decoration: none; color: inherit; transition: 0.3s; }
+
+/* Navigasi */
+nav {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 20px 5%; border-bottom: 1px solid #eee;
+    position: sticky; top: 0; background: rgba(255,255,255,0.95); z-index: 100;
+}
+.logo { font-weight: 900; font-size: 1.5rem; letter-spacing: -1px; }
+.menu a { margin-left: 20px; font-size: 0.9rem; font-weight: 500; }
+.menu a:hover { text-decoration: underline; }
+
+/* Hero */
+.hero {
+    height: 80vh; display: flex; flex-direction: column;
+    justify-content: center; align-items: center; text-align: center;
+    background: var(--gray); padding: 20px;
+}
+.hero h1 { font-size: 4rem; margin: 0; line-height: 1.1; }
+.hero p { max-width: 500px; margin-top: 20px; color: #666; }
+.btn-main {
+    margin-top: 30px; padding: 15px 40px; background: var(--accent);
+    color: white; border: none; font-size: 1rem; cursor: pointer;
+}
+
+/* Tombol Notifikasi */
+.notif-area {
+    text-align: center; padding: 40px; border-top: 1px solid #eee;
+}
+.btn-outline {
+    padding: 10px 20px; border: 1px solid black; background: transparent; cursor: pointer;
+}
+.btn-outline:hover { background: black; color: white; }
+
+/* Footer */
+footer { text-align: center; padding: 30px; font-size: 0.8rem; color: #888; border-top: 1px solid #eee; }

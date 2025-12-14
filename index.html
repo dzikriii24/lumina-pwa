@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumina Corp</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#000000">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">LUMINA.</div>
+        <div class="menu">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+        </div>
+    </nav>
+
+    <div class="hero">
+        <h1>DESIGN<br>FUTURE.</h1>
+        <p>Kami menciptakan pengalaman digital yang elegan, minimalis, dan fungsional. Website ini bisa diinstall dan berjalan offline.</p>
+        <button id="installBtn" class="btn-main" style="display:none;">INSTALL APP</button>
+    </div>
+
+    <div class="notif-area">
+        <h3>Stay Updated</h3>
+        <p>Dapatkan info terbaru langsung di layar Anda.</p>
+        <button onclick="askNotification()" class="btn-outline">Aktifkan Notifikasi</button>
+    </div>
+
+    <footer>
+        <p>© 2024 Lumina Corporation. PWA Ready.</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
